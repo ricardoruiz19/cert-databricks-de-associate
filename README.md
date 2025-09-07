@@ -1,0 +1,1 @@
+# cert-databricks-de-associate
